@@ -1,0 +1,1 @@
+``AutumnNet`` is a high abstraction level lua library for more convient and safe networking in Garry's Mod.
