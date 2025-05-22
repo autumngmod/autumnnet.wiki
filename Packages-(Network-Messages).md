@@ -36,7 +36,7 @@ autumnnet.listen("exampleMessage", function(package)
 end)
 ```
 
-### Listening
+## Listening
 > [!IMPORTANT]
 > Callback in the ``listen`` function is placed in ``coroutine``, so you can write asynchronous code in it.
 
