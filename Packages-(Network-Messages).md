@@ -1,4 +1,4 @@
-A packet is a ``net'' message received, processed by the **AutumnNet** ``net'' engine.
+A packet is a ``net`` message received, processed by the **AutumnNet** ``net`` engine.
 
 The packet is completely safe, meaning that it will contain all fields described in the schema.\
 Packets that do not have a particular field will be ignored by **AutumnNet**.
